@@ -1,0 +1,23 @@
+-- General
+vim.keymap.set("c", "w!!", "w !sudo tee > /dev/null %", { noremap = true, silent = true })
+vim.keymap.set("c", "x!!", "w !chmod +x %", { noremap = true, silent = true })
+vim.keymap.set("n", "<ESC>", "v:hlsearch ? ':nohl<CR>' : '<ESC>'", { expr = true, silent = true })
+vim.keymap.set("n", "<leader>b", ":Pick buffers<CR>")
+vim.keymap.set("n", "<leader>f", ":Pick files<CR>")
+vim.keymap.set("n", "<leader>h", ":Pick help<CR>")
+vim.keymap.set("n", "<leader>x", ":Ex<CR>")
+vim.keymap.set("n", "N", "Nzzzv")
+vim.keymap.set("n", "Q", "<nop>")
+vim.keymap.set("n", "n", "nzzzv")
+vim.keymap.set("v", "<", "<gv")
+vim.keymap.set("v", "<S-Tab>", "<gv")
+vim.keymap.set("v", "<Tab>", ">gv")
+vim.keymap.set("v", ">", ">gv")
+vim.keymap.set("v", "J", ":m '>+1<CR>gv=gv")
+vim.keymap.set("v", "K", ":m '<-2<CR>gv=gv")
+vim.keymap.set({ "n", "v", "x" }, "<leader>y", '"+y<CR>')
+
+-- LSP
+vim.keymap.set("i", "<c-space>", vim.lsp.completion.get)
+vim.keymap.set("n", "<F3>", vim.lsp.buf.format)
+vim.keymap.set("n", "gl", vim.diagnostic.open_float)

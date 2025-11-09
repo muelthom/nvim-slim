@@ -1,0 +1,11 @@
+vim.pack.add({
+    { src = "https://github.com/ThePrimeagen/harpoon", version = "harpoon2" },
+    { src = "https://github.com/nvim-lua/plenary.nvim" },
+    { src = "https://github.com/nvim-mini/mini.pick" },
+    { src = "https://github.com/nvim-treesitter/nvim-treesitter" },
+    { src = "https://github.com/vague-theme/vague.nvim" },
+})
+
+require("plugins.mini-pick")
+require("plugins.plenary") -- Load before harpoon
+require("plugins.harpoon")
