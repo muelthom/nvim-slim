@@ -4,8 +4,10 @@ vim.pack.add({
     { src = "https://github.com/nvim-mini/mini.pick" },
     { src = "https://github.com/nvim-treesitter/nvim-treesitter" },
     { src = "https://github.com/vague-theme/vague.nvim" },
+    { src = "https://github.com/mason-org/mason.nvim" },
 })
 
 require("plugins.mini-pick")
 require("plugins.plenary") -- Load before harpoon
 require("plugins.harpoon")
+require("plugins.mason")
