@@ -8,6 +8,5 @@ vim.pack.add({
 })
 
 require("plugins.mini-pick")
-require("plugins.plenary") -- Load before harpoon
 require("plugins.harpoon")
 require("plugins.mason")
