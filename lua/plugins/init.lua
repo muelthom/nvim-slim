@@ -5,8 +5,10 @@ vim.pack.add({
     { src = "https://github.com/nvim-treesitter/nvim-treesitter" },
     { src = "https://github.com/vague-theme/vague.nvim" },
     { src = "https://github.com/mason-org/mason.nvim" },
+    { src = "https://github.com/folke/which-key.nvim" },
 })
 
 require("plugins.mini-pick")
 require("plugins.harpoon")
 require("plugins.mason")
+require("plugins.which-key")
