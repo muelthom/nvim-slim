@@ -29,6 +29,14 @@ vim.api.nvim_create_autocmd("LspAttach", {
 })
 vim.opt.completeopt = { "menuone", "noinsert", "popup", "fuzzy" }
 
+-- Autoclose quickfix when an entry is selected.
+vim.api.nvim_create_autocmd("FileType", {
+    pattern = "qf",
+    callback = function()
+        vim.cmd([[nnoremap <buffer> <CR> <CR>:cclose<CR>]])
+    end,
+})
+
 vim.diagnostic.config({
     virtual_text = { current_line = true },
     float = {
